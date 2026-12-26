@@ -6,6 +6,60 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://bonevil-ca.github.io/runyard-releases/appcast.xml</link>
         <description>Most recent updates to Runyard</description>
         <language>en</language>
+        <item>
+            <title>Version 2026.12.0</title>
+            <pubDate>Sat, 26 Dec 2026 09:59:42 -0500</pubDate>
+            <sparkle:version>229</sparkle:version>
+            <sparkle:shortVersionString>2026.12.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description xml:lang="en"><![CDATA[
+<h3>New</h3>
+<ul>
+    <li><strong>Duplicate a tool</strong>: In Settings &rarr; Tools, right-click a tool and pick <em>Duplicate</em>, or press &#8984;D. The copy opens as an unsaved draft right under the original, named "Name copy", so you can change its folder, ports or commands before saving. Works for groups and for tools inside a group. Auto-start is turned off on copied services so a copy never starts beside the original.</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+    <li>The tool editor's header gives long tool names much more room. The type now sits under the name (with the group for nested tools), and Duplicate, Export, Help and Delete moved into one <em>More actions</em> menu.</li>
+    <li>Long action labels on group cards wrap to two lines in the popover and no longer run to the edge of the button.</li>
+    <li>A service whose folder is missing is flagged on its own Directory field and only that service fails to start.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+    <li>Tools with the same name in different groups no longer share log files. Logs of a tool inside a group now start with the group's name. Your existing logs are renamed automatically the first time Runyard opens.</li>
+    <li>Deleting a group no longer removes the logs of a same-named tool in another group.</li>
+    <li>Keep Awake now holds its own session for each service or health check, even when two of them share a name in different groups.</li>
+    <li>Keep Awake logs of renamed or deleted tools are cleaned up like other logs.</li>
+    <li>One renamed or missing project folder no longer blocks every save and reload in Settings.</li>
+    <li>Menu icons show again on macOS 27 in the tool editor and in the About tab's Help menu.</li>
+</ul>
+]]></description>
+            <description xml:lang="fr"><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+    <li><strong>Dupliquer un outil</strong> : Dans Réglages &rarr; Outils, faites un clic droit sur un outil et choisissez <em>Dupliquer</em>, ou appuyez sur &#8984;D. La copie s'ouvre comme brouillon non enregistré juste sous l'original, nommée « Nom copie », pour que vous puissiez changer son dossier, ses ports ou ses commandes avant d'enregistrer. Fonctionne pour les groupes et pour les outils à l'intérieur d'un groupe. Le démarrage automatique est désactivé sur les services copiés, pour qu'une copie ne démarre jamais à côté de l'original.</li>
+</ul>
+<h3>Améliorations</h3>
+<ul>
+    <li>L'en-tête de l'éditeur d'outil laisse beaucoup plus de place aux longs noms. Le type s'affiche maintenant sous le nom (avec le groupe pour les outils imbriqués), et Dupliquer, Exporter, l'aide et Supprimer sont regroupés dans un seul menu <em>Plus d'actions</em>.</li>
+    <li>Les longues étiquettes d'action sur les cartes de groupe passent sur deux lignes dans le popover et ne touchent plus le bord du bouton.</li>
+    <li>Un service dont le dossier est introuvable est signalé sur son propre champ Répertoire, et seul ce service échoue au démarrage.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+    <li>Les outils du même nom dans des groupes différents ne partagent plus leurs fichiers journaux. Les journaux d'un outil situé dans un groupe commencent maintenant par le nom du groupe. Vos journaux existants sont renommés automatiquement à la première ouverture de Runyard.</li>
+    <li>Supprimer un groupe ne supprime plus les journaux d'un outil du même nom dans un autre groupe.</li>
+    <li>Garder éveillé maintient maintenant sa propre session pour chaque service ou vérification d'état, même quand deux d'entre eux portent le même nom dans des groupes différents.</li>
+    <li>Les journaux Garder éveillé des outils renommés ou supprimés sont nettoyés comme les autres journaux.</li>
+    <li>Un dossier de projet renommé ou introuvable ne bloque plus tous les enregistrements et rechargements dans les Réglages.</li>
+    <li>Les icônes de menu s'affichent de nouveau sous macOS 27 dans l'éditeur d'outil et dans le menu Aide de l'onglet À propos.</li>
+</ul>
+]]></description>
+            <enclosure
+                url="https://github.com/bonevil-ca/runyard-releases/releases/download/2026.12.0/Runyard.dmg"
+                sparkle:edSignature="0+H1pyYgvJ4uzfecaTKuOjIAt6lYGE5Ng7tzFSNNYFSFotyVZpDD5AL9WBH4RzrIWL78knAVpMuJqgKQrPkSAQ=="
+                length="8102292"
+                type="application/octet-stream" />
+        </item>
                 <item>
             <title>Version 2026.10.0</title>
             <pubDate>Sun, 18 Oct 2026 10:21:55 -0400</pubDate>
@@ -148,6 +202,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +VdP1YdRo277N4M1kfEjsaIJ5/RDs3UT5IeVOHN0atHnzPPao1enm/373UuSJ8iil9hEeuT33oMnsSF8MzsGDw==
-length: 15279
+edSignature: mSbPRj5kl8B0S6NXZxEj9JIs8/i7+xlyPO2ZDnZa+QdAPNzR5V0BeHhXl/IK1kzWmupZSvfEULDM6GmovTBUDw==
+length: 20058
 -->

@@ -28,7 +28,7 @@ Requires macOS 14 Sonoma or later · Apple Silicon &amp; Intel · <a href="https
 
 Runyard runs in your menu bar (no dock icon) and manages the processes that make up your dev stack. You describe your tools in a single `config.json` file, and Runyard handles the rest: spawning processes in the right order, polling HTTP/TCP health checks, surfacing live status, and shutting everything down cleanly when you're done.
 
-It's not Electron, not a wrapper, not a webview — just native Swift and AppKit, designed to stay out of your way until you need it.
+It's not Electron, not a wrapper, not a webview. It's native Swift, built with AppKit and SwiftUI, designed to stay out of your way until you need it.
 
 <div align="center">
 <a href="https://bonevil.ca/runyard"><img src="https://bonevil.ca/assets/screenshots/en/screenshot-1.webp" alt="Runyard menu bar — start, stop, and monitor your dev stack" width="320" /></a>
@@ -54,6 +54,7 @@ It's not Electron, not a wrapper, not a webview — just native Swift and AppKit
 - **Keep Awake** — built-in `caffeinate` integration. Toggle a timed or indefinite session manually from the popover, or set `keepSystemAwake` on any service or probe so macOS only stays awake while it's actually running. Optionally keep the display awake too.
 - **Custom actions** — open URLs, run shell commands, execute AppleScripts, or reveal files. Scope each action to `running`, `stopped`, or `always` visibility.
 - **Shortcuts and groups** — flat quick-action lists or nested submenus to organize your stack the way you think about it.
+- **Duplicate a tool**: copy any service, health check, shortcut or group in Settings, then adjust the copy before saving.
 - **Export & import** — share or back up a tool's full setup as a `.runyard` file, with secrets scrubbed and a review step on import.
 
 ### Sync, localization & updates
