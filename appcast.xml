@@ -15,7 +15,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description xml:lang="en"><![CDATA[
 <h3>New</h3>
 <ul>
-    <li><strong>Duplicate a tool</strong>: In Settings &rarr; Tools, right-click a tool and pick <em>Duplicate</em>, or press &#8984;D. The copy opens as an unsaved draft right under the original, named "Name copy", so you can change its folder, ports or commands before saving. Works for groups and for tools inside a group. Auto-start is turned off on copied services so a copy never starts beside the original.</li>
+    <li><strong>Duplicate a tool</strong>: In Settings → Tools, right-click a tool and pick <em>Duplicate</em>, or press ⌘D. The copy opens as an unsaved draft right under the original, named "Name copy", so you can change its folder, ports or commands before saving. Works for groups and for tools inside a group. Auto-start is turned off on copied services so a copy never starts beside the original.</li>
 </ul>
 <h3>Improved</h3>
 <ul>
@@ -36,7 +36,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description xml:lang="fr"><![CDATA[
 <h3>Nouveautés</h3>
 <ul>
-    <li><strong>Dupliquer un outil</strong> : Dans Réglages &rarr; Outils, faites un clic droit sur un outil et choisissez <em>Dupliquer</em>, ou appuyez sur &#8984;D. La copie s'ouvre comme brouillon non enregistré juste sous l'original, nommée « Nom copie », pour que vous puissiez changer son dossier, ses ports ou ses commandes avant d'enregistrer. Fonctionne pour les groupes et pour les outils à l'intérieur d'un groupe. Le démarrage automatique est désactivé sur les services copiés, pour qu'une copie ne démarre jamais à côté de l'original.</li>
+    <li><strong>Dupliquer un outil</strong> : Dans Réglages → Outils, faites un clic droit sur un outil et choisissez <em>Dupliquer</em>, ou appuyez sur ⌘D. La copie s'ouvre comme brouillon non enregistré juste sous l'original, nommée « Nom copie », pour que vous puissiez changer son dossier, ses ports ou ses commandes avant d'enregistrer. Fonctionne pour les groupes et pour les outils à l'intérieur d'un groupe. Le démarrage automatique est désactivé sur les services copiés, pour qu'une copie ne démarre jamais à côté de l'original.</li>
 </ul>
 <h3>Améliorations</h3>
 <ul>
@@ -69,7 +69,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description xml:lang="en"><![CDATA[
 <h3>New</h3>
 <ul>
-    <li><strong>Keep Awake at launch</strong>: Turn on Settings &rarr; General &rarr; Keep Awake &rarr; <em>Activate when Runyard launches</em> to start a Keep Awake session as soon as Runyard opens, using your default duration. With Launch at Login also on, your Mac stays awake from the moment Runyard starts. Off by default. The one-time notice about closed-lid sleep shows when you turn the option on, so no alert appears when Runyard starts.</li>
+    <li><strong>Keep Awake at launch</strong>: Turn on Settings → General → Keep Awake → <em>Activate when Runyard launches</em> to start a Keep Awake session as soon as Runyard opens, using your default duration. With Launch at Login also on, your Mac stays awake from the moment Runyard starts. Off by default. The one-time notice about closed-lid sleep shows when you turn the option on, so no alert appears when Runyard starts.</li>
 </ul>
 <h3>Improved</h3>
 <ul>
@@ -77,12 +77,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 </ul>
 <h3>Fixed</h3>
 <ul>
-    <li>Runyard's menu bar icon now keeps its position and visibility tied to Runyard itself rather than to its launch order. After this update, the icon may move once. Drag it back with &#8984; and it will stay put.</li></ul>
+    <li>Runyard's menu bar icon now keeps its position and visibility tied to Runyard itself rather than to its launch order. After this update, the icon may move once. Drag it back with ⌘ and it will stay put.</li></ul>
 ]]></description>
             <description xml:lang="fr"><![CDATA[
 <h3>Nouveautés</h3>
 <ul>
-    <li><strong>Garder éveillé à l'ouverture</strong> : Activez Réglages &rarr; Général &rarr; Garder éveillé &rarr; <em>Activer à l'ouverture de Runyard</em> pour démarrer une session Garder éveillé dès l'ouverture de Runyard, selon votre durée par défaut. Si Lancer au démarrage est aussi activé, votre Mac reste éveillé dès que Runyard démarre. Désactivée par défaut. L'avis unique sur la mise en veille capot fermé s'affiche au moment où vous activez l'option, pour qu'aucune alerte n'apparaisse à l'ouverture de Runyard.</li>
+    <li><strong>Garder éveillé à l'ouverture</strong> : Activez Réglages → Général → Garder éveillé → <em>Activer à l'ouverture de Runyard</em> pour démarrer une session Garder éveillé dès l'ouverture de Runyard, selon votre durée par défaut. Si Lancer au démarrage est aussi activé, votre Mac reste éveillé dès que Runyard démarre. Désactivée par défaut. L'avis unique sur la mise en veille capot fermé s'affiche au moment où vous activez l'option, pour qu'aucune alerte n'apparaisse à l'ouverture de Runyard.</li>
 </ul>
 <h3>Améliorations</h3>
 <ul>
@@ -90,7 +90,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 </ul>
 <h3>Corrections</h3>
 <ul>
-    <li>La position et la visibilité de l'icône de Runyard dans la barre de menus sont maintenant liées à Runyard lui-même plutôt qu'à son ordre de lancement. Après cette mise à jour, l'icône peut changer de place une fois. Replacez-la en la glissant avec &#8984; et elle restera en place.</li></ul>
+    <li>La position et la visibilité de l'icône de Runyard dans la barre de menus sont maintenant liées à Runyard lui-même plutôt qu'à son ordre de lancement. Après cette mise à jour, l'icône peut changer de place une fois. Replacez-la en la glissant avec ⌘ et elle restera en place.</li></ul>
 ]]></description>
             <enclosure
                 url="https://github.com/bonevil-ca/runyard-releases/releases/download/2026.10.0/Runyard.dmg"
@@ -153,7 +153,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <ul>
     <li><strong>Export a tool</strong>: From the editor header or the sidebar context menu, export any service, shortcut, group, or health check to a <code>.runyard</code> file. Secrets and absolute home paths are redacted, with a clear summary of what was changed.</li>
     <li><strong>Import a tool</strong>: Bring a <code>.runyard</code> file in with a guided review sheet. Confirm commands, set folders and PATH entries per tool, and rename on collision. Double-clicking a <code>.runyard</code> file in Finder opens it straight into Runyard.</li>
-    <li><strong>Log rotation</strong>: Process and probe logs now rotate automatically based on size, number of kept rotations, and age. Tune the thresholds in Settings &rarr; Advanced.</li>
+    <li><strong>Log rotation</strong>: Process and probe logs now rotate automatically based on size, number of kept rotations, and age. Tune the thresholds in Settings → Advanced.</li>
     <li><strong>Config examples, one click away</strong>: A link to ready-made configuration examples now appears across the app, so a good starting point is always close.</li>
 </ul>
 <h3>Improved</h3>
@@ -176,7 +176,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <ul>
     <li><strong>Exporter un outil</strong> : Depuis l'en-tête de l'éditeur ou le menu contextuel de la barre latérale, exportez n'importe quel service, raccourci, groupe ou vérification d'état vers un fichier <code>.runyard</code>. Les secrets et les chemins personnels absolus sont caviardés, avec un résumé clair de ce qui a été modifié.</li>
     <li><strong>Importer un outil</strong> : Intégrez un fichier <code>.runyard</code> grâce à une fenêtre de révision guidée. Confirmez les commandes, définissez les dossiers et les entrées de PATH par outil, et renommez en cas de conflit. Un double-clic sur un fichier <code>.runyard</code> dans le Finder l'ouvre directement dans Runyard.</li>
-    <li><strong>Rotation des journaux</strong> : Les journaux des processus et des sondes pivotent maintenant automatiquement selon la taille, le nombre de rotations conservées et l'âge. Ajustez les seuils dans Réglages &rarr; Avancé.</li>
+    <li><strong>Rotation des journaux</strong> : Les journaux des processus et des sondes pivotent maintenant automatiquement selon la taille, le nombre de rotations conservées et l'âge. Ajustez les seuils dans Réglages → Avancé.</li>
     <li><strong>Exemples de configuration à un clic</strong> : Un lien vers des exemples de configuration prêts à l'emploi apparaît maintenant un peu partout dans l'app, pour qu'un bon point de départ soit toujours à portée de main.</li>
 </ul>
 <h3>Améliorations</h3>
@@ -202,6 +202,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mSbPRj5kl8B0S6NXZxEj9JIs8/i7+xlyPO2ZDnZa+QdAPNzR5V0BeHhXl/IK1kzWmupZSvfEULDM6GmovTBUDw==
-length: 20058
+edSignature: 9R/fPRwrGEFYeff2vK4g7JnCviIOAtv9bF0fGzmiszMbLup7luWnPZckUlc3QNhBNfevUgAQu48k74kvM1HmBw==
+length: 20012
 -->
